@@ -1,0 +1,182 @@
+/*
+ * Sahl Accessibility: what the visitor's choices do to the page.
+ *
+ * features.js puts classes on <html> and this file reacts to them. Nothing
+ * here applies until a class is set. The widget itself (#easy-access) is
+ * left out of every rule, so the panel stays readable whatever the visitor
+ * picks. Text size is done in JavaScript, see features.js.
+ *
+ * The rules use !important on purpose: they have to win over theme and
+ * page-builder styles, and they only exist while the visitor asks for them.
+ */
+
+/* ---------- Spacing ---------- */
+/* Level 1 is a gentle step, level 2 meets the WCAG 1.4.12 text spacing values. */
+
+html.ea-sp-1 body *:not(#easy-access):not(#easy-access *):not(:where(#wpadminbar, #wpadminbar *)) {
+	line-height: 1.6 !important;
+	letter-spacing: 0.06em !important;
+	word-spacing: 0.1em !important;
+}
+
+html.ea-sp-1 body p:not(#easy-access *) {
+	margin-block-end: 1.5em !important;
+}
+
+html.ea-sp-2 body *:not(#easy-access):not(#easy-access *):not(:where(#wpadminbar, #wpadminbar *)) {
+	line-height: 2 !important;
+	letter-spacing: 0.12em !important;
+	word-spacing: 0.16em !important;
+}
+
+html.ea-sp-2 body p:not(#easy-access *) {
+	margin-block-end: 2em !important;
+}
+
+/* Used by features.js while it measures and resizes text. */
+html.ea-measuring,
+html.ea-measuring *,
+html.ea-measuring *::before,
+html.ea-measuring *::after {
+	transition: none !important;
+}
+
+/* ---------- Colors ---------- */
+
+html.ea-colors,
+html.ea-colors body,
+html.ea-colors body *:not(#easy-access):not(#easy-access *):not(:where(img, video, canvas, iframe, svg, picture, #ea-guide, .ea-skip, #wpadminbar, #wpadminbar *)) {
+	background-color: var(--ea-page-bg) !important;
+	color: var(--ea-page-fg) !important;
+	border-color: var(--ea-page-fg) !important;
+	text-shadow: none !important;
+}
+
+html.ea-colors body a:not(#easy-access):not(#easy-access *):not(:where(#wpadminbar *)),
+html.ea-colors body a:not(#easy-access):not(#easy-access *):not(:where(#wpadminbar *)) *:not(:where(#wpadminbar *)) {
+	color: var(--ea-page-link) !important;
+}
+
+html.ea-colors body :is(input, textarea, select, button):not(#easy-access):not(#easy-access *):not(:where(#wpadminbar *)) {
+	border: 1px solid var(--ea-page-fg) !important;
+}
+
+/* ---------- Highlight links ---------- */
+
+html.ea-links body a:not(#easy-access):not(#easy-access *):not(:where(#wpadminbar *)) {
+	text-decoration: underline !important;
+	text-decoration-thickness: 0.12em !important;
+	text-underline-offset: 0.2em !important;
+	font-weight: 700 !important;
+	outline: 2px solid var(--ea-page-link, #b45309) !important;
+	outline-offset: 2px !important;
+}
+
+/* ---------- Stop animations ---------- */
+
+html.ea-still,
+html.ea-still *,
+html.ea-still *::before,
+html.ea-still *::after {
+	animation: none !important;
+	transition: none !important;
+	scroll-behavior: auto !important;
+}
+
+/* ---------- Large cursor ---------- */
+/* A 40px arrow, black with a white edge so it shows on any color. Links get
+   the same arrow filled yellow, so they still feel different. */
+
+html.ea-cursor,
+html.ea-cursor * {
+	cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M5 3v28l7-6 5 11 5-2-5-11h10z' fill='%230a0a09' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 5 3, auto !important;
+}
+
+html.ea-cursor a,
+html.ea-cursor a *,
+html.ea-cursor button,
+html.ea-cursor button *,
+html.ea-cursor [role="button"],
+html.ea-cursor label,
+html.ea-cursor select,
+html.ea-cursor summary {
+	cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M5 3v28l7-6 5 11 5-2-5-11h10z' fill='%23ffe14d' stroke='%230a0a09' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 5 3, pointer !important;
+}
+
+/* ---------- Readable font ---------- */
+/* OpenDyslexic, SIL Open Font License, see fonts/OpenDyslexic-OFL.txt.
+   The files are only downloaded when the font is switched on. Icon fonts are
+   left alone, or every icon on the page would turn into a letter. */
+
+@font-face {
+	font-family: "EA OpenDyslexic";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("fonts/opendyslexic-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "EA OpenDyslexic";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("fonts/opendyslexic-latin-700-normal.woff2") format("woff2");
+}
+
+html.ea-font body,
+html.ea-font body *:not(#easy-access):not(#easy-access *):not(:where(i, svg, .dashicons, [class*="icon"], [class*="fa-"], [class^="fa"], [class*="eicon"], [class*="material"], code, pre, kbd, #wpadminbar, #wpadminbar *)) {
+	font-family: "EA OpenDyslexic", "Comic Sans MS", "Trebuchet MS", sans-serif !important;
+}
+
+/* ---------- Reading guide ---------- */
+
+#ea-guide {
+	position: fixed;
+	inset-inline: 0;
+	top: 0;
+	z-index: 999980;
+	height: 48px;
+	/* Two lines and an empty middle, so the line being read stays fully legible. */
+	border-block: 3px solid #0a0a09;
+	background: transparent;
+	box-shadow: 0 0 0 1px #fff, inset 0 0 0 1px #fff;
+	pointer-events: none;
+	will-change: transform;
+}
+
+/* ---------- Skip link ---------- */
+
+.ea-skip {
+	position: fixed;
+	inset-block-start: 8px;
+	inset-inline-start: 8px;
+	z-index: 2147483000;
+	padding: 12px 18px;
+	border: 2px solid #0a0a09;
+	border-radius: 10px;
+	background: #daff3d;
+	color: #0a0a09;
+	font: 700 16px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+	text-decoration: none;
+	transform: translateY(-200%);
+}
+
+.ea-skip:focus {
+	transform: none;
+	outline: 3px solid #0a0a09;
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.ea-skip {
+		transition: transform 0.15s ease-out;
+	}
+}
+
+@media print {
+	#ea-guide,
+	.ea-skip {
+		display: none !important;
+	}
+}

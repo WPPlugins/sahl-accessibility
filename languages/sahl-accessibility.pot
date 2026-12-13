@@ -1,0 +1,440 @@
+# Copyright (C) 2026 Saif Ur Rehman
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sahl Accessibility 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sahl-accessibility\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T20:11:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: sahl-accessibility\n"
+
+
+#. Author URI of the plugin
+#: easy-access.php
+msgid "https://devpulse360.com/"
+msgstr ""
+
+#. Author of the plugin
+#: easy-access.php
+msgid "Saif Ur Rehman"
+msgstr ""
+
+#. Description of the plugin
+#: easy-access.php
+msgid "A light accessibility toolbar for visitors: text size, spacing, contrast, reading guide and read aloud, with Arabic and Urdu support built in."
+msgstr ""
+
+#: templates/admin/settings-page.php:23 templates/admin/settings-page.php:29 includes/admin/class-settings-page.php:94 includes/admin/class-settings-page.php:95
+msgid "Sahl Accessibility"
+msgstr ""
+
+#: templates/admin/settings-page.php:28
+msgid "Sahl Accessibility settings"
+msgstr ""
+
+#: templates/admin/settings-page.php:56
+msgid "Save changes"
+msgstr ""
+
+#: templates/admin/settings-page.php:73
+msgid "Live preview"
+msgstr ""
+
+#: templates/admin/settings-page.php:74
+msgid "Preview size"
+msgstr ""
+
+#: templates/admin/settings-page.php:75
+msgid "Desktop"
+msgstr ""
+
+#: templates/admin/settings-page.php:76
+msgid "Phone"
+msgstr ""
+
+#: templates/admin/settings-page.php:79
+msgid "Your site with the Sahl Accessibility widget, using the values in this form"
+msgstr ""
+
+#: templates/admin/settings-page.php:82
+msgid "This shows your home page with the values in the form. Nothing is saved until you press Save changes."
+msgstr ""
+
+#: includes/class-plugin.php:84
+msgid "Settings"
+msgstr ""
+
+#: includes/class-settings.php:240
+msgid "English"
+msgstr ""
+
+#: includes/class-settings.php:241
+msgid "Spanish (Español)"
+msgstr ""
+
+#: includes/class-settings.php:242
+msgid "Arabic (العربية)"
+msgstr ""
+
+#: includes/class-settings.php:243
+msgid "Urdu (اردو)"
+msgstr ""
+
+#: includes/class-settings.php:252
+msgid "Show on site"
+msgstr ""
+
+#: includes/class-settings.php:253
+msgid "Turn off to hide the widget from visitors without deactivating the plugin."
+msgstr ""
+
+#: includes/class-settings.php:259
+msgid "Edge tab position"
+msgstr ""
+
+#: includes/class-settings.php:261
+msgid "Right"
+msgstr ""
+
+#: includes/class-settings.php:262
+msgid "Left"
+msgstr ""
+
+#: includes/class-settings.php:269
+msgid "Tab label"
+msgstr ""
+
+#: includes/class-settings.php:270
+msgid "Leave empty to use \"Access\", translated into the visitor's language."
+msgstr ""
+
+#: includes/class-settings.php:271
+msgid "Access"
+msgstr ""
+
+#: includes/class-settings.php:278
+msgid "Show quick bar"
+msgstr ""
+
+#: includes/class-settings.php:279
+msgid "Tapping the tab first shows four shortcuts. Off means the tab opens the full drawer."
+msgstr ""
+
+#: includes/class-settings.php:285 includes/admin/class-compare-tab.php:58
+msgid "Skip to content link"
+msgstr ""
+
+#: includes/class-settings.php:286
+msgid "Adds a link at the very top that keyboard users can use to jump past the menu. It stays hidden until it gets focus, and is skipped if your theme already has one."
+msgstr ""
+
+#: includes/class-settings.php:292
+msgid "Hide on pages"
+msgstr ""
+
+#: includes/class-settings.php:293
+msgid "The widget will not show on the pages you pick. Search by title, then choose a result."
+msgstr ""
+
+#: includes/class-settings.php:301
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-settings.php:302
+msgid "Used as a fill behind dark text. Pick a light, bright color so labels stay readable."
+msgstr ""
+
+#: includes/class-settings.php:308
+msgid "Panel theme"
+msgstr ""
+
+#: includes/class-settings.php:310
+msgid "Dark"
+msgstr ""
+
+#: includes/class-settings.php:311
+msgid "Light"
+msgstr ""
+
+#: includes/class-settings.php:318
+msgid "Tab shape"
+msgstr ""
+
+#: includes/class-settings.php:320
+msgid "Edge (docked to the side)"
+msgstr ""
+
+#: includes/class-settings.php:321
+msgid "Round button"
+msgstr ""
+
+#: includes/class-settings.php:328
+msgid "Corner radius"
+msgstr ""
+
+#: includes/class-settings.php:338
+msgid "Heading font"
+msgstr ""
+
+#: includes/class-settings.php:340
+msgid "Match my theme"
+msgstr ""
+
+#: includes/class-settings.php:341
+msgid "System font"
+msgstr ""
+
+#: includes/class-settings.php:350
+msgid "Profiles"
+msgstr ""
+
+#: includes/class-settings.php:352
+msgid "Focus"
+msgstr ""
+
+#: includes/class-settings.php:353
+msgid "Low vision"
+msgstr ""
+
+#: includes/class-settings.php:354
+msgid "Calm"
+msgstr ""
+
+#: includes/class-settings.php:355
+msgid "Dyslexia"
+msgstr ""
+
+#: includes/class-settings.php:362
+msgid "Reading"
+msgstr ""
+
+#: includes/class-settings.php:364
+msgid "Reading guide"
+msgstr ""
+
+#: includes/class-settings.php:365
+msgid "Read aloud"
+msgstr ""
+
+#: includes/class-settings.php:366
+msgid "Text size"
+msgstr ""
+
+#: includes/class-settings.php:367
+msgid "Spacing"
+msgstr ""
+
+#: includes/class-settings.php:374
+msgid "Tools"
+msgstr ""
+
+#: includes/class-settings.php:376
+msgid "Colors"
+msgstr ""
+
+#: includes/class-settings.php:377
+msgid "Highlight links"
+msgstr ""
+
+#: includes/class-settings.php:378
+msgid "Stop animations"
+msgstr ""
+
+#: includes/class-settings.php:379
+msgid "Large cursor"
+msgstr ""
+
+#: includes/class-settings.php:380
+msgid "Readable font"
+msgstr ""
+
+#: includes/class-settings.php:389
+msgid "Available languages"
+msgstr ""
+
+#: includes/class-settings.php:390
+msgid "Spanish, Arabic and Urdu still need a review by native speakers."
+msgstr ""
+
+#: includes/class-settings.php:397
+msgid "Default language"
+msgstr ""
+
+#: includes/class-settings.php:398
+msgid "Auto detect follows the site language, then the browser."
+msgstr ""
+
+#: includes/class-settings.php:399
+msgid "Auto detect"
+msgstr ""
+
+#: includes/class-settings.php:405
+msgid "Show language switch"
+msgstr ""
+
+#: includes/class-settings.php:411
+msgid "Follow WPML or Polylang"
+msgstr ""
+
+#: includes/class-settings.php:412
+msgid "When a translation plugin is active, the widget uses the language of the page being viewed."
+msgstr ""
+
+#: includes/class-settings.php:418
+msgid "Right to left for Arabic and Urdu"
+msgstr ""
+
+#: includes/class-settings.php:419
+msgid "Flips the panel layout when a right-to-left language is active."
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:41
+msgid "Free vs Pro"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:52
+msgid "Text size and spacing"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:53
+msgid "Contrast, night, cream and accent colors"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:54
+msgid "Four profiles: Focus, Low vision, Calm, Dyslexia"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:55
+msgid "Reading guide and readable font"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:56
+msgid "Read aloud with the browser voices"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:57
+msgid "Highlight links, stop animations, large cursor"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:59
+msgid "English, Spanish, Arabic and Urdu with right-to-left layout"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:60
+msgid "Page checker that finds accessibility problems"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:61
+msgid "Accessibility statement generator"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:62
+msgid "Color-blind filters"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:63
+msgid "Voice control and keyboard shortcuts"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:64
+msgid "Usage statistics without personal data"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:87
+msgid "Everything ticked in the “This plugin” column works fully in this plugin, with no limits and no trial period. Pro is planned as a separate add-on plugin that you would install next to this one. It does not exist yet, and nothing in this plugin is held back for it."
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:91
+msgid "What this plugin includes and what the Pro add-on is planned to add"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:94
+msgid "Feature"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:95
+msgid "This plugin"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:96
+msgid "Pro add-on (planned)"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:106
+msgid "Included"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:106
+msgid "Not included"
+msgstr ""
+
+#: includes/admin/class-compare-tab.php:115
+msgid "Learn about the Pro add-on"
+msgstr ""
+
+#: includes/admin/class-field-renderer.php:190 includes/admin/class-page-search.php:95
+msgid "(no title)"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:128
+msgid "General"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:129
+msgid "Design"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:130
+msgid "Features"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:131
+msgid "Languages"
+msgstr ""
+
+#. translators: %s: title of a page.
+#: includes/admin/class-settings-page.php:193
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#. translators: %s: title of a page.
+#: includes/admin/class-settings-page.php:194
+msgid "Searching…"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:195
+msgid "Nothing found. Try another word."
+msgstr ""
+
+#. translators: %d: number of search results.
+#: includes/admin/class-settings-page.php:197
+#, php-format
+msgid "%d results. Choose one to hide the widget there."
+msgstr ""
+
+#. translators: %d: number of search results.
+#: includes/admin/class-settings-page.php:198
+msgid "1 result. Choose it to hide the widget there."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:199
+msgid "Added."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:200
+msgid "The search did not work. Reload the page and try again."
+msgstr ""
+
+#: includes/admin/class-settings-page.php:201
+msgid "Loading preview…"
+msgstr ""
+
+#: includes/admin/class-settings-page.php:216
+msgid "You do not have permission to change these settings."
+msgstr ""
